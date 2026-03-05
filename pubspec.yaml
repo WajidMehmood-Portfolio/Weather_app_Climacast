@@ -1,0 +1,66 @@
+name: climacast
+description: A smart weather companion app
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core packages
+  http: ^1.1.0
+  provider: ^6.0.5
+  geolocator: ^10.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+  cupertino_icons: ^1.0.6
+  
+  # Animation packages
+  animations: ^2.0.7
+  flutter_staggered_animations: ^1.1.0
+  lottie: ^2.6.0
+  shimmer: ^3.0.0
+  
+  # New Animation Packages for Weather Effects
+  simple_animations: ^5.0.2
+  animate_do: ^3.0.2
+  animated_text_kit: ^4.2.2
+  flutter_animate: ^4.2.0
+  particle_field: ^1.0.0   # ✅ Updated version
+  
+  # UI enhancement packages
+  google_fonts: ^6.1.0
+  flutter_native_splash: ^2.3.0
+  flutter_launcher_icons: ^0.13.1
+  
+  # Utility packages
+  url_launcher: ^6.1.14
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#4A90E2"
+  image: assets/logo.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/logo.png
+    color: "#4A90E2"
